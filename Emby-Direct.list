@@ -6,3 +6,10 @@ IP-CIDR,211.154.22.74/32
 DOMAIN,wcdn.a.puq.li
 DOMAIN,cdn.younopro.de
 DOMAIN,yyetdnt.younopro.de
+
+# 观澜白名单 日本白名单 & 美国白名单
+DOMAIN,jp.guanlanio.xyz
+DOMAIN,us.guanlanio.xyz
+
+# 螃蟹Emby直连地址
+DOMAIN,emby.289278.xyz
